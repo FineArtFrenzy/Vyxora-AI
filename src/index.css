@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #8b5cf6;
+  --color-brand-secondary: #6366f1;
+  --color-brand-bg: #0a0a0a;
+  --color-brand-surface: #111111;
+  --color-brand-border: rgba(255, 255, 255, 0.08);
+  --color-brand-text-primary: #ffffff;
+  --color-brand-text-secondary: #a1a1aa;
+  
+  --shadow-brand-glow: 0 0 20px rgba(139, 92, 246, 0.3);
+  --shadow-brand-glow-strong: 0 0 30px rgba(139, 92, 246, 0.5);
+  
+  --animate-spin-slow: spin 3s linear infinite;
+}
+
+@utility glass {
+  background-color: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.05);
+}
